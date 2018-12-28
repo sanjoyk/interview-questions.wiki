@@ -1,15 +1,10 @@
 Welcome to the interview-questions wiki!
 1. Implement Promise.all
 
+The Promise.all(iterable) method returns a single Promise that resolves when all of the promises in the iterable argument have resolved or when the iterable argument contains no promises.
+It rejects with the reason of the first promise that rejects.
 
-
-// The Promise.all(iterable) method returns a single Promise that 
-// resolves when all of the promises in the iterable argument have resolved 
-// or when the iterable argument contains no promises.
-// It rejects with the reason of the first promise that rejects.
-
-
-//step 1: considering all are promise
+step 1: considering all are promise
 ```
 function promiseAll(promsieArray) {
   let numberOfPromise = promsieArray.length;
@@ -64,7 +59,7 @@ promiseAll(createPromiseArray([200, 300, 100, 10], [true, false, true, true]))
   .catch(error => console.log(error));
 ```
 
-//step 2: considering all are combination of promise and static value
+step 2: considering all are combination of promise and static value
 ```
 function promiseAllV2(promsieArray) {
   let numberOfPromise = promsieArray.length;
@@ -95,7 +90,7 @@ function promiseAllV2(promsieArray) {
   });
 }
 ```
-///example 1
+example 1
 ```
 var promise1 = Promise.resolve("sanjoy");
 var promise2 = "sanjoy";
