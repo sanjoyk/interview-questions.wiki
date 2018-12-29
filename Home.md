@@ -120,7 +120,18 @@ promiseAllV2([promise1, promise2, promise3, promise4])
 3. How to download an image if image position is in viewport.
 4. difference between async and defer, and how parsing happens if file loaded in both the way.
 Read [this article](https://flaviocopes.com/javascript-async-defer/) and make an example
-5. difference between HTTP1 and HTTP2
+5. difference between HTTP1 and HTTP2:
+
+a. HTTP/2 is binary, instead of textual.
+b. It is fully multiplexed, sending multiple requests in parallel over a single TCP connection.
+c. It uses header compression HPACK to reduce overhead.
+d. It allows servers to “push” responses proactively into client caches instead of waiting for a new request for each resource
+e. It uses the new ALPN extension which allows for faster-encrypted connections since the application protocol is determined during the initial connection.
+f. It reduces additional round trip times (RTT), making your website load faster without any optimization.
+g. Domain sharding and asset concatenation is no longer needed with HTTP/2.
+
+and read [deference between http1 and http2](https://medium.com/@factoryhr/http-2-the-difference-between-http-1-1-benefits-and-how-to-use-it-38094fa0e95b)
+
 6. Difference between preload and prefetch
 
 
