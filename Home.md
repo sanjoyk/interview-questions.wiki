@@ -121,6 +121,7 @@ promiseAllV2([promise1, promise2, promise3, promise4])
 4. difference between async and defer, and how parsing happens if file loaded in both the way.
 Read [this article](https://flaviocopes.com/javascript-async-defer/) and make an example
 5. difference between HTTP1 and HTTP2
+6. Difference between preload and prefetch
 
 
 
